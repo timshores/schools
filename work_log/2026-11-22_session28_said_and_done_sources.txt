@@ -16,3 +16,8 @@ Checked
 - amherstma.gov as a source of older minutes: its Agenda Center carries school committee agendas only from August
   2026, and its Archive Center holds only the 2011-14 Regional School District Planning Committee. Older minutes
   are BoardDocs archive PDFs, which open directly.
+
+Links to agenda items (Tim, later the same day: a PDF opened on its own doesn't say which meeting it came from)
+- url now opens the agenda item a document was posted under, so the reader lands at its meeting; new column
+  document_url opens the file itself at the cited page. Archived records (2004-2021) still link to the PDF, since
+  BoardDocs files them by school year and each names its own meeting. README updated to match.

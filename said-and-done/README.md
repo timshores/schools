@@ -14,16 +14,20 @@ table.
 | `entry` | The entry as the page names it |
 | `source` | The document: file name, agenda section, meeting |
 | `page` | The page of the PDF the entry comes from |
-| `url` | The link. For a PDF it opens at that page |
+| `url` | The link: the agenda item a document was posted under, the meeting for minutes, or the PDF for archived records |
+| `document_url` | For an attachment, the file itself, opening at the cited page |
 | `link_type`, `how_to_open` | What the link does, and any extra clicks it needs |
 
 ## How the links behave
 
-- **PDF attachments**, including minutes attached as PDFs and the archived minutes from before 2020, open directly,
-  at the cited page in most browsers.
+- **Documents posted to a meeting** (presentations, reports, memos, minutes attached as PDFs) link to the agenda item
+  they were posted under, so you land at the meeting. The document is among the item's attachments. `document_url`
+  opens it directly, at the cited page in most browsers.
+- **Archived records (2004-2021)** link straight to the PDF. BoardDocs files them by school year, not by meeting,
+  and each names its own meeting.
 - **Minutes written in BoardDocs** (most meetings since 2020) take one more click. The link opens the meeting; choose
   View Minutes and the minutes open in a pop-up window. BoardDocs has no link straight to them.
-- **Agenda items** open on BoardDocs with their text and attachments.
+- **Agenda items** quoted for their own text open on BoardDocs.
 - **Letters, emails and grievances sent to the RSC** have no public copy. They are listed by date and type only.
 - **"Looked for, none found"** rows have no document. They record that the archive was searched for something and
   nothing turned up.
